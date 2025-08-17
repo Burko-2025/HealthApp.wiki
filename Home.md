@@ -76,5 +76,5 @@ java HealthApp
 This project uses the MIT License.
 
 This is what the program looks like when its running:
-<img width="2560" height="1440" alt="Screenshot 2025-08-16 at 2 57 22 PM" src="https://github.com/user-attachments/assets/8d768a50-11af-441a-9a3b-4053e581c944" />
-<img width="2560" height="1440" alt="Screenshot 2025-08-16 at 2 55 14 PM" src="https://github.com/user-attachments/assets/b671f5b6-f109-45e0-a8ec-b7beba6fc562" />
+<img width="2560" height="1440" alt="Screenshot 2025-08-17 at 2 15 17 PM" src="https://github.com/user-attachments/assets/ec00dadc-a7ab-4f58-a999-fad40ec93338" />
+<img width="2560" height="1440" alt="Screenshot 2025-08-17 at 2 01 08 PM" src="https://github.com/user-attachments/assets/d8cc494a-dc99-4f2c-ac3c-fd08910eaf72" />
