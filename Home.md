@@ -6,6 +6,7 @@ HealthApp is a Java console application designed to help users track their fitne
 
 ## Features
 
+* Track individual users.
 * Track daily meals with calories.
 * Log exercises and calories burned.
 * Automatically suggest daily calorie goals based on age, sex, weight, height, and activity level.
